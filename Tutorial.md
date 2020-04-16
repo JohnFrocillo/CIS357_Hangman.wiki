@@ -1,0 +1,1 @@
+![](https://keep.google.com/u/1/media/v2/1qdr4VkAbNzSL_VLH7ILyp32woXtnLemLhJ9qnmCOgz-k9xwIk42WfDCdLu12Ew/1D8-8r2gVODeMBbEJ1hbTBdpTwUAZfaKmIt6YmhPtQwpTyS0mE82YyeK_uJol1Uc?accept=image/gif,image/jpeg,image/jpg,image/png,image/webp,audio/aac&sz=434)
