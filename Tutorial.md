@@ -1,1 +1,0 @@
-# Tutorial for Designing the Hangman Mobile Game
