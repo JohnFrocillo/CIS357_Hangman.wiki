@@ -1,1 +1,1 @@
-This is the initial tutorial page.
+# Tutorial for Designing the Hangman Mobile Game
